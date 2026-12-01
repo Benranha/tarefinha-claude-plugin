@@ -1,0 +1,17 @@
+{
+  "name": "tarefinha",
+  "description": "Plugins do Tarefinha para o Claude.",
+  "owner": {
+    "name": "Tarefinha",
+    "email": "contato@tarefinha.app.br"
+  },
+  "plugins": [
+    {
+      "name": "tarefinha",
+      "description": "Conecta o Claude ao Tarefinha: resumo da semana, Fila de aprovação, rotina das crianças e prêmios. As mudanças valem na hora, a seu pedido.",
+      "version": "1.1.0",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
